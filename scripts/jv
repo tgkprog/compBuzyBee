@@ -1,0 +1,30 @@
+#!/bin/bash
+# Java Version Switcher
+# Usage: source jv [17|21]
+# Default: 21
+
+# Get version parameter, default to 21
+VERSION=${1:-21}
+
+# Construct Java home path
+JAVA_PATH="/usr/lib/jvm/java-${VERSION}-openjdk-amd64"
+
+# Check if Java version exists
+if [ ! -d "$JAVA_PATH" ]; then
+    echo "❌ Error: Java ${VERSION} not found at ${JAVA_PATH}"
+    return 1 2>/dev/null || exit 1
+fi
+
+# Set JAVA_HOME
+export JAVA_HOME="$JAVA_PATH"
+
+# Remove all existing /usr/lib/jvm/ entries from PATH
+PATH_CLEANED=$(echo "$PATH" | tr ':' '\n' | grep -v '^/usr/lib/jvm/' | tr '\n' ':' | sed 's/:$//')
+
+# Add new JAVA_HOME/bin to PATH (at the front for priority)
+export PATH="${JAVA_HOME}/bin:${PATH_CLEANED}"
+
+# Verify and display
+echo "✅ Switched to Java ${VERSION}"
+echo "   JAVA_HOME: ${JAVA_HOME}"
+echo "   java -version: $(java -version 2>&1 | head -1)"
