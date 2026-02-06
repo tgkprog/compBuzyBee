@@ -1,0 +1,14 @@
+#!/bin/bash
+# cpu100set - set CPU scaling to maximum performance (100% frequency)
+# non-sticky (resets on reboot)
+
+echo "Setting CPU to maximum performance (100%)..."
+
+# Get max frequency from hardware
+MAX_KHZ=$(cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_available_frequencies | awk '{print $1}')
+
+# Set the governor to performance (this usually forces max freq)
+# And set the upper frequency limit just in case
+sudo cpupower frequency-set -g performance -u ${MAX_KHZ}kHz
+
+echo "Successfully set to performance governor with max limit ${MAX_KHZ}kHz."

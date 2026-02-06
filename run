@@ -1,0 +1,8 @@
+#!/bin/bash
+# run - Build and run BusyBee with default config.properties
+
+# Ensure building first
+./gradlew build -x test
+
+# Run with local config.properties
+java -jar build/libs/busybee-0.0.1-SNAPSHOT.jar config.properties

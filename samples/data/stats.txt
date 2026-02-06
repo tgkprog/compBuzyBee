@@ -1,0 +1,645 @@
+--- 2026-02-06T03:53:13.395880443 ---
+Current max limit:
+ frequency should be within 1.40 GHz and 2.30 GHz.
+
+Current running speed (per core):
+cpu MHz		: 2295.705
+cpu MHz		: 2295.650
+cpu MHz		: 2295.705
+cpu MHz		: 2295.697
+temp1:        +55.0°C  
+edge:         +65.0°C  
+temp1:        +65.2°C  (high = +70.0°C)
+                       (crit = +100.0°C, hyst = +99.0°C)
+temp1:        +66.0°C  
+
+--- 2026-02-06T03:54:13.323475211 ---
+Current max limit:
+ frequency should be within 1.40 GHz and 2.30 GHz.
+
+Current running speed (per core):
+cpu MHz		: 2295.697
+cpu MHz		: 2295.638
+cpu MHz		: 2295.640
+cpu MHz		: 2295.624
+temp1:        +54.0°C  
+edge:         +70.0°C  
+temp1:        +70.4°C  (high = +70.0°C)
+                       (crit = +100.0°C, hyst = +99.0°C)
+temp1:        +72.0°C  
+
+--- 2026-02-06T04:02:17.204752081 ---
+Current max limit:
+ frequency should be within 1.40 GHz and 2.30 GHz.
+
+Current running speed (per core):
+cpu MHz		: 2295.727
+cpu MHz		: 2295.731
+cpu MHz		: 2295.699
+cpu MHz		: 2295.696
+temp1:        +54.0°C  
+edge:         +70.0°C  
+temp1:        +70.0°C  (high = +70.0°C)
+                       (crit = +100.0°C, hyst = +99.0°C)
+temp1:        +70.0°C  
+
+--- 2026-02-06T04:02:32.121450625 ---
+Current max limit:
+ frequency should be within 1.40 GHz and 2.30 GHz.
+
+Current running speed (per core):
+cpu MHz		: 2295.697
+cpu MHz		: 2295.714
+cpu MHz		: 2293.518
+cpu MHz		: 2295.685
+temp1:        +55.0°C  
+edge:         +70.0°C  
+temp1:        +70.2°C  (high = +70.0°C)
+                       (crit = +100.0°C, hyst = +99.0°C)
+temp1:        +69.0°C  
+
+--- 2026-02-06T04:02:47.121290351 ---
+Current max limit:
+ frequency should be within 1.40 GHz and 2.30 GHz.
+
+Current running speed (per core):
+cpu MHz		: 2295.676
+cpu MHz		: 2295.716
+cpu MHz		: 2295.676
+cpu MHz		: 2292.821
+temp1:        +55.0°C  
+edge:         +69.0°C  
+temp1:        +69.5°C  (high = +70.0°C)
+                       (crit = +100.0°C, hyst = +99.0°C)
+temp1:        +68.0°C  
+
+--- 2026-02-06T04:03:02.150593540 ---
+Current max limit:
+ frequency should be within 1.40 GHz and 2.30 GHz.
+
+Current running speed (per core):
+cpu MHz		: 2295.661
+cpu MHz		: 2295.700
+cpu MHz		: 2295.689
+cpu MHz		: 2295.696
+temp1:        +55.0°C  
+edge:         +70.0°C  
+temp1:        +70.6°C  (high = +70.0°C)
+                       (crit = +100.0°C, hyst = +99.0°C)
+temp1:        +71.0°C  
+
+--- 2026-02-06T04:03:17.129633016 ---
+Current max limit:
+ frequency should be within 1.40 GHz and 2.30 GHz.
+
+Current running speed (per core):
+cpu MHz		: 2295.256
+cpu MHz		: 2295.686
+cpu MHz		: 2295.707
+cpu MHz		: 2295.698
+temp1:        +55.0°C  
+edge:         +70.0°C  
+temp1:        +70.4°C  (high = +70.0°C)
+                       (crit = +100.0°C, hyst = +99.0°C)
+temp1:        +70.0°C  
+
+--- 2026-02-06T04:03:32.167042093 ---
+Current max limit:
+ frequency should be within 1.40 GHz and 2.30 GHz.
+
+Current running speed (per core):
+cpu MHz		: 2295.698
+cpu MHz		: 2295.709
+cpu MHz		: 2295.692
+cpu MHz		: 2295.681
+temp1:        +55.0°C  
+edge:         +70.0°C  
+temp1:        +70.8°C  (high = +70.0°C)
+                       (crit = +100.0°C, hyst = +99.0°C)
+temp1:        +69.0°C  
+
+--- 2026-02-06T04:03:47.152501298 ---
+Current max limit:
+ frequency should be within 1.40 GHz and 2.30 GHz.
+
+Current running speed (per core):
+cpu MHz		: 2295.661
+cpu MHz		: 2295.674
+cpu MHz		: 2295.717
+cpu MHz		: 2295.675
+temp1:        +55.0°C  
+edge:         +69.0°C  
+temp1:        +69.8°C  (high = +70.0°C)
+                       (crit = +100.0°C, hyst = +99.0°C)
+temp1:        +68.0°C  
+
+--- 2026-02-06T04:04:02.121124976 ---
+Current max limit:
+ frequency should be within 1.40 GHz and 2.30 GHz.
+
+Current running speed (per core):
+cpu MHz		: 2295.704
+cpu MHz		: 2295.711
+cpu MHz		: 2295.695
+cpu MHz		: 2294.673
+temp1:        +55.0°C  
+edge:         +69.0°C  
+temp1:        +69.4°C  (high = +70.0°C)
+                       (crit = +100.0°C, hyst = +99.0°C)
+temp1:        +68.0°C  
+
+--- 2026-02-06T04:04:17.118424071 ---
+Current max limit:
+ frequency should be within 1.40 GHz and 2.30 GHz.
+
+Current running speed (per core):
+cpu MHz		: 2295.469
+cpu MHz		: 2295.712
+cpu MHz		: 2295.703
+cpu MHz		: 2295.708
+temp1:        +56.0°C  
+edge:         +69.0°C  
+temp1:        +69.5°C  (high = +70.0°C)
+                       (crit = +100.0°C, hyst = +99.0°C)
+temp1:        +68.0°C  
+
+--- 2026-02-06T04:04:32.123782182 ---
+Current max limit:
+ frequency should be within 1.40 GHz and 2.30 GHz.
+
+Current running speed (per core):
+cpu MHz		: 2295.660
+cpu MHz		: 2295.700
+cpu MHz		: 2295.706
+cpu MHz		: 2295.677
+temp1:        +56.0°C  
+edge:         +69.0°C  
+temp1:        +69.2°C  (high = +70.0°C)
+                       (crit = +100.0°C, hyst = +99.0°C)
+temp1:        +68.0°C  
+
+--- 2026-02-06T04:04:47.125099010 ---
+Current max limit:
+ frequency should be within 1.40 GHz and 2.30 GHz.
+
+Current running speed (per core):
+cpu MHz		: 2295.708
+cpu MHz		: 2295.710
+cpu MHz		: 2293.588
+cpu MHz		: 2295.707
+temp1:        +56.0°C  
+edge:         +69.0°C  
+temp1:        +69.5°C  (high = +70.0°C)
+                       (crit = +100.0°C, hyst = +99.0°C)
+temp1:        +68.0°C  
+
+--- 2026-02-06T04:05:02.126594189 ---
+Current max limit:
+ frequency should be within 1.40 GHz and 2.30 GHz.
+
+Current running speed (per core):
+cpu MHz		: 2295.330
+cpu MHz		: 2295.697
+cpu MHz		: 2295.708
+cpu MHz		: 2295.692
+temp1:        +56.0°C  
+edge:         +69.0°C  
+temp1:        +69.4°C  (high = +70.0°C)
+                       (crit = +100.0°C, hyst = +99.0°C)
+temp1:        +68.0°C  
+
+--- 2026-02-06T04:05:17.126737453 ---
+Current max limit:
+ frequency should be within 1.40 GHz and 2.30 GHz.
+
+Current running speed (per core):
+cpu MHz		: 2295.665
+cpu MHz		: 2295.702
+cpu MHz		: 2295.694
+cpu MHz		: 2295.688
+temp1:        +56.0°C  
+edge:         +69.0°C  
+temp1:        +69.6°C  (high = +70.0°C)
+                       (crit = +100.0°C, hyst = +99.0°C)
+temp1:        +69.0°C  
+
+--- 2026-02-06T04:05:48.533088102 ---
+Current max limit:
+ frequency should be within 1.40 GHz and 2.30 GHz.
+
+Current running speed (per core):
+cpu MHz		: 2295.703
+cpu MHz		: 2295.698
+cpu MHz		: 2295.698
+cpu MHz		: 2295.667
+temp1:        +53.0°C  
+edge:         +69.0°C  
+temp1:        +69.6°C  (high = +70.0°C)
+                       (crit = +100.0°C, hyst = +99.0°C)
+temp1:        +68.0°C  
+
+--- 2026-02-06T04:05:48.584237092 ---
+Current max limit:
+ frequency should be within 1.40 GHz and 2.30 GHz.
+
+Current running speed (per core):
+cpu MHz		: 2295.717
+cpu MHz		: 2295.709
+cpu MHz		: 2295.684
+cpu MHz		: 2295.662
+temp1:        +53.0°C  
+edge:         +69.0°C  
+temp1:        +69.5°C  (high = +70.0°C)
+                       (crit = +100.0°C, hyst = +99.0°C)
+temp1:        +68.0°C  
+
+--- 2026-02-06T04:06:02.125773495 ---
+Current max limit:
+ frequency should be within 1.40 GHz and 2.30 GHz.
+
+Current running speed (per core):
+cpu MHz		: 2295.697
+cpu MHz		: 2295.727
+cpu MHz		: 2295.690
+cpu MHz		: 2294.951
+temp1:        +56.0°C  
+edge:         +69.0°C  
+temp1:        +69.0°C  (high = +70.0°C)
+                       (crit = +100.0°C, hyst = +99.0°C)
+temp1:        +68.0°C  
+
+--- 2026-02-06T04:06:17.141969624 ---
+Current max limit:
+ frequency should be within 1.40 GHz and 2.30 GHz.
+
+Current running speed (per core):
+cpu MHz		: 2295.658
+cpu MHz		: 2295.680
+cpu MHz		: 2295.705
+cpu MHz		: 2295.721
+temp1:        +56.0°C  
+edge:         +69.0°C  
+temp1:        +69.5°C  (high = +70.0°C)
+                       (crit = +100.0°C, hyst = +99.0°C)
+temp1:        +68.0°C  
+
+--- 2026-02-06T04:06:32.157247609 ---
+Current max limit:
+ frequency should be within 1.40 GHz and 2.30 GHz.
+
+Current running speed (per core):
+cpu MHz		: 2295.729
+cpu MHz		: 2295.692
+cpu MHz		: 2295.659
+cpu MHz		: 2295.715
+temp1:        +56.0°C  
+edge:         +69.0°C  
+temp1:        +69.5°C  (high = +70.0°C)
+                       (crit = +100.0°C, hyst = +99.0°C)
+temp1:        +69.0°C  
+
+--- 2026-02-06T04:06:47.122001238 ---
+Current max limit:
+ frequency should be within 1.40 GHz and 2.30 GHz.
+
+Current running speed (per core):
+cpu MHz		: 2295.650
+cpu MHz		: 2292.301
+cpu MHz		: 2295.581
+cpu MHz		: 2295.703
+temp1:        +56.0°C  
+edge:         +69.0°C  
+temp1:        +69.5°C  (high = +70.0°C)
+                       (crit = +100.0°C, hyst = +99.0°C)
+temp1:        +69.0°C  
+
+--- 2026-02-06T04:07:02.127704771 ---
+Current max limit:
+ frequency should be within 1.40 GHz and 2.30 GHz.
+
+Current running speed (per core):
+cpu MHz		: 2295.738
+cpu MHz		: 2295.692
+cpu MHz		: 2295.680
+cpu MHz		: 2295.704
+temp1:        +56.0°C  
+edge:         +69.0°C  
+temp1:        +69.8°C  (high = +70.0°C)
+                       (crit = +100.0°C, hyst = +99.0°C)
+temp1:        +69.0°C  
+
+--- 2026-02-06T04:07:17.181587644 ---
+Current max limit:
+ frequency should be within 1.40 GHz and 2.30 GHz.
+
+Current running speed (per core):
+cpu MHz		: 2295.658
+cpu MHz		: 2295.677
+cpu MHz		: 2295.687
+cpu MHz		: 2295.674
+temp1:        +56.0°C  
+edge:         +70.0°C  
+temp1:        +70.0°C  (high = +70.0°C)
+                       (crit = +100.0°C, hyst = +99.0°C)
+temp1:        +69.0°C  
+
+--- 2026-02-06T04:10:04.367228874 ---
+Current max limit:
+ frequency should be within 1.40 GHz and 2.30 GHz.
+
+Current running speed (per core):
+cpu MHz		: 2295.679
+cpu MHz		: 2295.705
+cpu MHz		: 2295.717
+cpu MHz		: 2295.692
+temp1:        +55.0°C  
+edge:         +53.0°C  
+temp1:        +53.4°C  (high = +70.0°C)
+                       (crit = +100.0°C, hyst = +99.0°C)
+temp1:        +54.0°C  
+
+--- 2026-02-06T04:10:19.344618528 ---
+Current max limit:
+ frequency should be within 1.40 GHz and 2.30 GHz.
+
+Current running speed (per core):
+cpu MHz		: 2295.700
+cpu MHz		: 2295.698
+cpu MHz		: 2295.694
+cpu MHz		: 2295.702
+temp1:        +55.0°C  
+edge:         +57.0°C  
+temp1:        +57.6°C  (high = +70.0°C)
+                       (crit = +100.0°C, hyst = +99.0°C)
+temp1:        +58.0°C  
+
+--- 2026-02-06T04:10:34.344625185 ---
+Current max limit:
+ frequency should be within 1.40 GHz and 2.30 GHz.
+
+Current running speed (per core):
+cpu MHz		: 2295.118
+cpu MHz		: 2295.707
+cpu MHz		: 2295.700
+cpu MHz		: 2295.692
+temp1:        +55.0°C  
+edge:         +59.0°C  
+temp1:        +59.6°C  (high = +70.0°C)
+                       (crit = +100.0°C, hyst = +99.0°C)
+temp1:        +61.0°C  
+
+--- 2026-02-06T04:10:49.348340487 ---
+Current max limit:
+ frequency should be within 1.40 GHz and 2.30 GHz.
+
+Current running speed (per core):
+cpu MHz		: 2295.679
+cpu MHz		: 2295.722
+cpu MHz		: 2295.459
+cpu MHz		: 2295.675
+temp1:        +55.0°C  
+edge:         +63.0°C  
+temp1:        +63.1°C  (high = +70.0°C)
+                       (crit = +100.0°C, hyst = +99.0°C)
+temp1:        +62.0°C  
+
+--- 2026-02-06T04:11:04.350359031 ---
+Current max limit:
+ frequency should be within 1.40 GHz and 2.30 GHz.
+
+Current running speed (per core):
+cpu MHz		: 2295.611
+cpu MHz		: 2295.584
+cpu MHz		: 2295.582
+cpu MHz		: 2295.583
+temp1:        +55.0°C  
+edge:         +64.0°C  
+temp1:        +64.1°C  (high = +70.0°C)
+                       (crit = +100.0°C, hyst = +99.0°C)
+temp1:        +63.0°C  
+
+--- 2026-02-06T04:11:19.344080892 ---
+Current max limit:
+ frequency should be within 1.40 GHz and 2.30 GHz.
+
+Current running speed (per core):
+cpu MHz		: 2295.721
+cpu MHz		: 2295.696
+cpu MHz		: 2295.715
+cpu MHz		: 2295.717
+temp1:        +55.0°C  
+edge:         +65.0°C  
+temp1:        +65.2°C  (high = +70.0°C)
+                       (crit = +100.0°C, hyst = +99.0°C)
+temp1:        +64.0°C  
+
+--- 2026-02-06T04:11:34.343623667 ---
+Current max limit:
+ frequency should be within 1.40 GHz and 2.30 GHz.
+
+Current running speed (per core):
+cpu MHz		: 2295.690
+cpu MHz		: 2295.037
+cpu MHz		: 2295.688
+cpu MHz		: 2295.689
+temp1:        +55.0°C  
+edge:         +65.0°C  
+temp1:        +65.4°C  (high = +70.0°C)
+                       (crit = +100.0°C, hyst = +99.0°C)
+temp1:        +64.0°C  
+
+--- 2026-02-06T04:11:49.358591331 ---
+Current max limit:
+ frequency should be within 1.40 GHz and 2.30 GHz.
+
+Current running speed (per core):
+cpu MHz		: 2295.703
+cpu MHz		: 2295.696
+cpu MHz		: 2295.678
+cpu MHz		: 2295.677
+temp1:        +55.0°C  
+edge:         +66.0°C  
+temp1:        +66.2°C  (high = +70.0°C)
+                       (crit = +100.0°C, hyst = +99.0°C)
+temp1:        +64.0°C  
+
+--- 2026-02-06T04:12:04.347565505 ---
+Current max limit:
+ frequency should be within 1.40 GHz and 2.30 GHz.
+
+Current running speed (per core):
+cpu MHz		: 2295.680
+cpu MHz		: 2295.116
+cpu MHz		: 2295.671
+cpu MHz		: 2295.669
+temp1:        +55.0°C  
+edge:         +66.0°C  
+temp1:        +66.1°C  (high = +70.0°C)
+                       (crit = +100.0°C, hyst = +99.0°C)
+temp1:        +65.0°C  
+
+--- 2026-02-06T04:12:19.347462128 ---
+Current max limit:
+ frequency should be within 1.40 GHz and 2.30 GHz.
+
+Current running speed (per core):
+cpu MHz		: 2295.679
+cpu MHz		: 2295.697
+cpu MHz		: 2295.261
+cpu MHz		: 2295.707
+temp1:        +55.0°C  
+edge:         +66.0°C  
+temp1:        +66.4°C  (high = +70.0°C)
+                       (crit = +100.0°C, hyst = +99.0°C)
+temp1:        +65.0°C  
+
+--- 2026-02-06T04:12:34.345567297 ---
+Current max limit:
+ frequency should be within 1.40 GHz and 2.30 GHz.
+
+Current running speed (per core):
+cpu MHz		: 2295.132
+cpu MHz		: 2295.745
+cpu MHz		: 2295.705
+cpu MHz		: 2295.689
+temp1:        +55.0°C  
+edge:         +66.0°C  
+temp1:        +66.2°C  (high = +70.0°C)
+                       (crit = +100.0°C, hyst = +99.0°C)
+temp1:        +65.0°C  
+
+--- 2026-02-06T04:12:49.345616012 ---
+Current max limit:
+ frequency should be within 1.40 GHz and 2.30 GHz.
+
+Current running speed (per core):
+cpu MHz		: 2295.696
+cpu MHz		: 2295.671
+cpu MHz		: 2295.708
+cpu MHz		: 2295.706
+temp1:        +55.0°C  
+edge:         +66.0°C  
+temp1:        +66.1°C  (high = +70.0°C)
+                       (crit = +100.0°C, hyst = +99.0°C)
+temp1:        +65.0°C  
+
+--- 2026-02-06T04:13:04.343405632 ---
+Current max limit:
+ frequency should be within 1.40 GHz and 2.30 GHz.
+
+Current running speed (per core):
+cpu MHz		: 2295.664
+cpu MHz		: 2295.693
+cpu MHz		: 2295.076
+cpu MHz		: 2295.718
+temp1:        +55.0°C  
+edge:         +66.0°C  
+temp1:        +66.5°C  (high = +70.0°C)
+                       (crit = +100.0°C, hyst = +99.0°C)
+temp1:        +65.0°C  
+
+--- 2026-02-06T04:13:19.347294661 ---
+Current max limit:
+ frequency should be within 1.40 GHz and 2.30 GHz.
+
+Current running speed (per core):
+cpu MHz		: 2295.135
+cpu MHz		: 2295.715
+cpu MHz		: 2295.704
+cpu MHz		: 2295.665
+temp1:        +55.0°C  
+edge:         +66.0°C  
+temp1:        +66.2°C  (high = +70.0°C)
+                       (crit = +100.0°C, hyst = +99.0°C)
+temp1:        +65.0°C  
+
+--- 2026-02-06T04:13:34.343380881 ---
+Current max limit:
+ frequency should be within 1.40 GHz and 2.30 GHz.
+
+Current running speed (per core):
+cpu MHz		: 2295.599
+cpu MHz		: 2295.629
+cpu MHz		: 2295.608
+cpu MHz		: 2295.633
+temp1:        +55.0°C  
+edge:         +66.0°C  
+temp1:        +66.2°C  (high = +70.0°C)
+                       (crit = +100.0°C, hyst = +99.0°C)
+temp1:        +65.0°C  
+
+--- 2026-02-06T04:13:49.338854016 ---
+Current max limit:
+ frequency should be within 1.40 GHz and 2.70 GHz.
+
+Current running speed (per core):
+cpu MHz		: 2893.923
+cpu MHz		: 2894.602
+cpu MHz		: 2894.617
+cpu MHz		: 2894.579
+temp1:        +55.0°C  
+edge:         +78.0°C  
+temp1:        +78.9°C  (high = +70.0°C)
+                       (crit = +100.0°C, hyst = +99.0°C)
+temp1:        +71.0°C  
+
+--- 2026-02-06T04:14:04.343714332 ---
+Current max limit:
+ frequency should be within 1.40 GHz and 2.70 GHz.
+
+Current running speed (per core):
+cpu MHz		: 2694.930
+cpu MHz		: 2694.958
+cpu MHz		: 2694.955
+cpu MHz		: 2694.326
+temp1:        +54.0°C  
+edge:         +85.0°C  
+temp1:        +85.0°C  (high = +70.0°C)
+                       (crit = +100.0°C, hyst = +99.0°C)
+temp1:        +75.0°C  
+
+--- 2026-02-06T23:16:47.253005252 ---
+Current max limit:
+ frequency should be within 1.40 GHz and 2.30 GHz.
+
+Current running speed (per core):
+cpu MHz		: 2295.659
+cpu MHz		: 2295.632
+cpu MHz		: 2295.679
+cpu MHz		: 2295.692
+temp1:        +44.0°C  
+edge:         +56.0°C  
+temp1:        +56.6°C  (high = +70.0°C)
+                       (crit = +100.0°C, hyst = +99.0°C)
+temp1:        +58.0°C  
+
+--- 2026-02-06T23:17:02.426130399 ---
+Current max limit:
+ frequency should be within 1.40 GHz and 2.30 GHz.
+
+Current running speed (per core):
+cpu MHz		: 2295.659
+cpu MHz		: 2295.654
+cpu MHz		: 2295.655
+cpu MHz		: 2294.911
+temp1:        +44.0°C  
+edge:         +62.0°C  
+temp1:        +62.4°C  (high = +70.0°C)
+                       (crit = +100.0°C, hyst = +99.0°C)
+temp1:        +61.0°C  
+
+--- 2026-02-06T23:17:17.490058267 ---
+Current max limit:
+ frequency should be within 1.40 GHz and 2.30 GHz.
+
+Current running speed (per core):
+cpu MHz		: 2295.696
+cpu MHz		: 2295.489
+cpu MHz		: 2295.740
+cpu MHz		: 2295.705
+temp1:        +44.0°C  
+edge:         +64.0°C  
+temp1:        +64.5°C  (high = +70.0°C)
+                       (crit = +100.0°C, hyst = +99.0°C)
+temp1:        +63.0°C  
+

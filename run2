@@ -1,0 +1,9 @@
+#!/bin/bash
+# run2 -  BusyBee with /sample/bzy settings
+
+#
+# ensure output directory exists
+mkdir -p ./samples/data
+
+# Run with sample properties
+java -jar build/libs/busybee-0.0.1-SNAPSHOT.jar samples/bzy.properties
